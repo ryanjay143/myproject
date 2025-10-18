@@ -1,0 +1,25 @@
+@import 'react-big-calendar/lib/css/react-big-calendar.css';
+
+/* Small theme tweaks to match project tokens */
+.rbc-calendar {
+  background: transparent;
+}
+.rbc-toolbar {
+  background: rgba(255,255,255,0.03);
+  border: none;
+  padding: 0.75rem;
+  border-radius: 0.5rem;
+}
+.rbc-event {
+  background: rgba(99,102,241,0.9); /* indigo-500 as fallback */
+  color: white;
+  border: none;
+  padding: 0.25rem 0.5rem;
+  border-radius: 0.35rem;
+}
+.rbc-event.rbc-selected {
+  box-shadow: 0 6px 18px rgba(99,102,241,0.2);
+}
+.rbc-today {
+  background: rgba(255,255,255,0.02);
+}
